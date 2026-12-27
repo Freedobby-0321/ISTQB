@@ -1,6 +1,6 @@
 # ISTQB / CSTS 문제 풀이 앱 — 기능 & QA 포트폴리오
 
-![CI](https://github.com/WindowHyun/ISTQB/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/Freedobby-0321/ISTQB/actions/workflows/ci.yml/badge.svg)
 ![tests](https://img.shields.io/badge/tests-unit%20%2B%20e2e%20(CI%20gated)-brightgreen)
 ![License](https://img.shields.io/badge/License-MIT%20(code)-yellow)
 ![stack](https://img.shields.io/badge/React%2019-TypeScript-blue)
@@ -11,7 +11,7 @@ ISTQB Foundation Level v4.0 및 CSTS(SW 테스트 전문가) 한국어 기출 **
 > 결함 근본원인 분석(RCA) · CI 품질 게이트**로 품질을 책임진 1인 프로젝트입니다.
 > "무엇을 만들었는가"보다 **"품질을 어떻게 보장했는가"** 를 보여주는 사례입니다.
 
-- 저장소: `github.com/WindowHyun/ISTQB`
+- 저장소: `github.com/Freedobby-0321/ISTQB`
 - 역할: 1인 (기획 · 데이터 · 프론트엔드 · **QA/테스트 자동화 · CI/CD**)
 - 데모: 시험 콘텐츠 저작권상 **공개 라이브 배포 대신 스크린샷·GIF·로컬/비공개 데모로 제공** (아래 [데모 자료](#데모-자료-gif--스크린샷) · [라이선스/데모 정책](#라이선스--데이터-저작권--데모-정책) 참고)
 
