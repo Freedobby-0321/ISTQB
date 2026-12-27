@@ -11,7 +11,7 @@ test.describe("이슈·보완점 제보 링크", () => {
     await page.goto("/");
     const link = page.getByTestId("feedback-link-gate");
     await expect(link).toBeVisible();
-    await expect(link).toHaveAttribute("href", new RegExp(SHEET_HOST));
+    await expect(link).toHaveAttribute("href", SHEET_HOST);
     await expect(link).toHaveAttribute("target", "_blank");
     await expect(link).toHaveAttribute("rel", /noopener/);
     // 사용법 버튼도 같은 줄에 그대로 남아 있다(기존 진입점 회귀 방지).
@@ -22,7 +22,7 @@ test.describe("이슈·보완점 제보 링크", () => {
     await openProduct(page, "ISTQB");
     const link = page.getByTestId("feedback-link");
     await expect(link).toBeVisible();
-    await expect(link).toHaveAttribute("href", new RegExp(SHEET_HOST));
+    await expect(link).toHaveAttribute("href", SHEET_HOST);
     await expect(link).toHaveAttribute("target", "_blank");
     await expect(link).toHaveAttribute("rel", /noopener/);
   });
